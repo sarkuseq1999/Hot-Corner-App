@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+*.pdb
+hotcorner_debug.log
+ConvertIcon.csx
